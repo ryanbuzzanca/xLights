@@ -14,6 +14,8 @@ XLIGHTS/NUTCRACKER RELEASE NOTES
     -bug (ryanbuzzanca)          Exported model GIFs and automation GIF clips could carry stray colors from
                                  leftover memory in frames with few colors, and the same export could
                                  differ from run to run
+    -bug (ryanbuzzanca)          Models on No Controller crept to ever higher start channels, until xLights ran out of
+                                 memory, when another model had a string start channel relative to one of them (#7561)
     -enh (dkulp)                 DMX moving heads: zoom, iris, focus and frost channels and shutter ranges
                                  (closed, open, strobe, pulse, random). The preview draws a round beam
                                  that zooms, softens and strobes, the Moving Head effect has a Beam tab to
